@@ -6,7 +6,7 @@ Fill this page with the actual values from your environment. The source lesson d
 
 | Item | Value |
 |---|---|
-| Hypervisor | `TODO: VirtualBox / VMware / other` |
+| Hypervisor | `VirtualBox` |
 | Host OS | Windows OS |
 | Wazuh OVA version | 14.14.6 |
 | Wazuh server VM name | kalifate |
