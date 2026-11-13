@@ -1,0 +1,10 @@
+<!-- Example rule from the supplied lesson.
+     Merge into /var/ossec/etc/rules/local_rules.xml.
+     Confirm rule ID uniqueness and XML structure for your Wazuh version. -->
+<group name="windows,sysmon,sysmon_process-anomalies,">
+  <rule id="100000" level="15">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.eventdata.image" type="pcre2">(?i)\\mimikatz\.exe$</field>
+    <description>Sysmon - Mimikatz Executed</description>
+  </rule>
+</group>

@@ -1,0 +1,16 @@
+<!-- Add these entries inside the existing <ossec_config> root
+     in the Windows agent ossec.conf. Avoid duplicate entries. -->
+<localfile>
+  <location>System</location>
+  <log_format>eventchannel</log_format>
+</localfile>
+
+<localfile>
+  <location>active-response\active-responses.log</location>
+  <log_format>syslog</log_format>
+</localfile>
+
+<localfile>
+  <location>Microsoft-Windows-Sysmon/Operational</location>
+  <log_format>eventchannel</log_format>
+</localfile>

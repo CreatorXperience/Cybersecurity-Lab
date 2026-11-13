@@ -1,0 +1,2 @@
+<!-- Add inside the existing <syscheck> section in the Windows agent config. -->
+<directories check_all="yes" realtime="yes">C:/Users/Public/Downloads</directories>
