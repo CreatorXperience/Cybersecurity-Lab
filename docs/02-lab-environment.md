@@ -7,18 +7,16 @@ Fill this page with the actual values from your environment. The source lesson d
 | Item | Value |
 |---|---|
 | Hypervisor | `TODO: VirtualBox / VMware / other` |
-| Host OS | `TODO` |
-| Wazuh OVA version | `TODO: record downloaded appliance version` |
-| Wazuh server VM name | `TODO` |
-| Wazuh server OS | `TODO: identify from appliance` |
-| Windows VM version | `TODO` |
-| Windows VM name | `TODO` |
-| Windows agent version | `TODO` |
-| Sysmon installed? | `TODO: yes/no; version` |
-| Network mode | `TODO: host-only / NAT / bridged / internal` |
-| Wazuh server IP | `TODO` |
-| Windows endpoint IP | `TODO` |
-| Default gateway | `TODO` |
+| Host OS | Windows OS |
+| Wazuh OVA version | 14.14.6 |
+| Wazuh server VM name | kalifate |
+| Wazuh server OS | ubuntu |
+| Windows VM version | windows 11 |
+| Sysmon installed? | yes| 
+| Network mode | Internal |
+| Wazuh server IP | 10.0.0.111 |
+| Windows endpoint IP | 10.0.0.0.120 |
+| Default gateway | 10.0.0.1 (pfsense) |
 
 ## Suggested topology
 
@@ -29,9 +27,9 @@ Use a private virtual network for the Wazuh server and Windows endpoint. Ensure 
 | Setting | Actual value |
 |---|---|
 | Interface name on Wazuh VM | `TODO` |
-| IPv4 address | `TODO` |
-| Netmask/prefix | `TODO` |
-| Default gateway | `TODO` |
-| DNS server | `TODO` |
+| IPv4 address | 10.0.0.111 |
+| Netmask/prefix | 255.255.255.0 |
+| Default gateway | 10.0.0.1 |
+| DNS server | 10.0.0.1 |
 
 Do not paste the tutorial's example IP addresses without checking your own network. The source contains inconsistent example subnets.
