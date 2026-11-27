@@ -1,6 +1,6 @@
 # Wazuh Malware Detection Lab
 
-A hands-on SIEM and endpoint-monitoring lab based on **Introduction to Wazuh Part 1: Setup and Detecting Malware**.
+A hands-on SIEM and endpoint-monitoring lab based on **Introduction to Wazuh Parts 1 and 2: Setup, Malware Detection, VirusTotal Integration, and PowerShell Logging**.
 
 > **Lab status:** Documentation is based on the supplied lesson and has been reorganized into a step-by-step walkthrough. Validate commands and configuration against the Wazuh release and operating systems you actually deploy. Screenshots and environment-specific values remain intentionally unfilled until captured from the lab.
 
@@ -74,6 +74,11 @@ The tutorial describes one Wazuh virtual appliance and one Windows VM. It does n
 - A FIM alert for downloading or extracting an archive is not the same as a Sysmon process-creation alert. The two detection paths are validated separately in this documentation.
 - Do not publish API keys, passwords, private IP details that you consider sensitive, endpoint identifiers, or real malware samples in this repository.
 
+## Part 2 configuration examples
+
+- `configs/powershell-eventchannels.xml` — Windows PowerShell event-channel collection.
+- `configs/virustotal-integration.xml.example` — VirusTotal integration example with a safe API-key placeholder.
+
 ## Evidence checklist
 
 - [ ] Wazuh OVA imported and booted
@@ -84,12 +89,14 @@ The tutorial describes one Wazuh virtual appliance and one Windows VM. It does n
 - [ ] Custom rule loaded by Wazuh manager
 - [ ] Benign test process generates the expected custom alert
 - [ ] FIM detects a file creation, modification, and deletion in the monitored directory
+- [ ] VirusTotal enrichment tested without exposing sensitive files or API keys
+- [ ] Archive logging and PowerShell event collection validated
 - [ ] Investigation notes completed
 - [ ] Screenshots sanitized and added
 
 ## Source
 
-Primary source: supplied lesson, **“Introduction to Wazuh Part 1: Setup and Detecting Malware.”** This repository reorganizes and clarifies that lesson; it does not claim to reproduce screenshots that were not included in the text supplied.
+Primary sources: supplied lessons **“Introduction to Wazuh Part 1: Setup and Detecting Malware”** and **“Intro to Wazuh Part 2: VirusTotal Integration and PowerShell Logging.”** The repository reorganizes and clarifies the supplied material; it does not claim to reproduce screenshots that were not included in the text supplied.
 
 ## Disclaimer
 
