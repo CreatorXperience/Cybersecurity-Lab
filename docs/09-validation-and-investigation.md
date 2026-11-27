@@ -8,10 +8,12 @@
 | Agent enrolment | Start Windows agent | Endpoint appears active | `TODO` |
 | System log collection | Generate benign Windows activity | System channel events arrive | `TODO` |
 | Sysmon collection | Generate a benign process event | Sysmon event is visible in Wazuh | `TODO` |
-| Custom process rule | Run a benign test process named `mimikatz.exe` in the disposable VM | Custom rule description appears | `TODO` |
+| Custom process rule | In the disposable VM, run a harmless test executable whose process image is named `mimikatz.exe` | Custom rule description appears for the process-creation event | `TODO` |
 | FIM create | Create a test file in Downloads | File-added event appears | `TODO` |
 | FIM modify | Change the test file | File-modified event appears | `TODO` |
 | FIM delete | Delete the test file | File-deleted event appears | `TODO` |
+
+**Important distinction:** downloading or extracting an archive named `mimikatz.zip` is a file-system change. It does not generate the Sysmon process-creation event required by the custom execution rule. Validate FIM and process execution detection as two separate controls.
 
 ## Alert investigation workflow
 
