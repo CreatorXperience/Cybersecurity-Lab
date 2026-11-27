@@ -25,7 +25,8 @@ Add the directory entry inside the appropriate `<syscheck>` section of the exist
 <directories check_all="yes" realtime="yes">C:/Users/Public/Downloads</directories>
 ```
 
-The source lesson describes:
+Do not add this element at the top level of `ossec.conf`; it belongs within the existing Syscheck configuration. The source lesson describes:
+
 - `check_all="yes"` as checking file attributes and hashes.
 - `realtime="yes"` as enabling real-time monitoring and alerting.
 
@@ -66,4 +67,12 @@ These benign operations validate file creation, modification, and deletion monit
 
 In the Wazuh dashboard, filter for events associated with the Windows endpoint and the monitored file path. Confirm whether the expected create, modify, and delete events appear.
 
-The original lesson downloads a Mimikatz archive into the monitored directory. A benign test file is sufficient to validate FIM behavior and is safer for a public portfolio lab.
+### Optional: reproduce the source lesson's archive-download test
+
+The source lesson downloads a Mimikatz ZIP archive to the monitored folder. If you are reproducing the file-change portion in an isolated lab, the corrected PowerShell syntax is:
+
+```powershell
+Invoke-WebRequest -Uri "https://github.com/ParrotSec/mimikatz/archive/refs/heads/master.zip" -OutFile "C:\Users\Public\Downloads\mimikatz.zip"
+```
+
+This tests detection of the **ZIP file being created**. FIM does not, by itself, prove that an executable inside the archive was executed. The process-creation rule in the previous section is a separate test. Prefer the harmless test-file procedure above for routine validation.
