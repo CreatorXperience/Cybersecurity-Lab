@@ -4,7 +4,7 @@
 
 Create a custom Wazuh manager rule that matches a Sysmon process-creation event where the image path ends in `mimikatz.exe`.
 
-The source lesson identifies Mimikatz as a well-known credential-extraction tool. Treat it as potentially harmful dual-use software and keep testing inside a disposable, isolated VM.
+The source lesson identifies Mimikatz as a well-known credential-access tool. Treat it as potentially harmful dual-use software and keep testing inside a disposable, isolated VM.
 
 ## 1. Edit local rules
 
@@ -40,15 +40,17 @@ Check service status and manager logs if the service does not restart cleanly.
 
 ## 3. Validate safely
 
-For a safe first validation of the filename-matching rule, create a harmless test executable or other benign test process named `mimikatz.exe` in the disposable Windows VM. The rule is based on the process image path; a text file merely downloaded with that name will not create a process-creation event.
+This rule matches a **process-creation event**, not simply the presence or download of a file. For a safe first validation, use a harmless test executable in the disposable Windows VM and arrange for its process image name to be `mimikatz.exe`. Do not use a real credential-dumping utility just to test a filename condition.
 
-The original lesson runs Mimikatz commands, including credential-access operations. This repository does not reproduce those operational steps. Do not run credential-dumping commands on a host containing real credentials.
+The original lesson runs Mimikatz commands, including credential-access operations. This repository intentionally does not reproduce those operational steps. Never run credential-dumping commands on a host containing real credentials or data.
 
 ## 4. Expected result
 
-If the event is collected and decoded as expected, the Wazuh alert should include the description:
+If the Sysmon event is collected and decoded as expected, the Wazuh alert should include the description:
 
-`Sysmon - Mimikatz Executed`
+```text
+Sysmon - Mimikatz Executed
+```
 
 The source rule sets alert level `15`. Confirm the actual alert fields and rule match in your own Wazuh dashboard; do not assume a rule is working solely because the manager restarted.
 
