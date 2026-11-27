@@ -2,11 +2,11 @@
 
 ## 1. Download the appliance
 
-The source lesson directs learners to the Wazuh packages site to download the pre-built OVA:
+The lesson specifies Wazuh OVA version **4.14.6**:
 
-- https://packages.wazuh.com/
+- [Download Wazuh 4.14.6 OVA](https://packages.wazuh.com/4.x/vm/wazuh-4.14.6.ova)
 
-Select the appliance appropriate to the lesson/version you intend to follow. Record the exact version and download date in the environment inventory.
+If you use a different release, record its version and check the matching Wazuh documentation. Do not assume every UI label or configuration detail is identical across releases.
 
 ## 2. Import the OVA
 
