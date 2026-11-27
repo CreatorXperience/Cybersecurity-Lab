@@ -1,6 +1,6 @@
 # Wazuh Malware Detection Lab
 
-A hands-on SIEM and endpoint-monitoring lab based on **Introduction to Wazuh Parts 1 and 2: Setup, Malware Detection, VirusTotal Integration, and PowerShell Logging**.
+A hands-on SIEM and endpoint-monitoring lab based on **Introduction to Wazuh Parts 1–3: Setup, Malware Detection, VirusTotal Integration, PowerShell Logging, Sysmon Tuning, Custom Rules, and Adversary Emulation**.
 
 > **Lab status:** Documentation is based on the supplied lesson and has been reorganized into a step-by-step walkthrough. Validate commands and configuration against the Wazuh release and operating systems you actually deploy. Screenshots and environment-specific values remain intentionally unfilled until captured from the lab.
 
@@ -63,6 +63,7 @@ The tutorial describes one Wazuh virtual appliance and one Windows VM. It does n
 7. Add the [custom process detection rule](docs/07-custom-mimikatz-detection.md).
 8. Enable [File Integrity Monitoring](docs/08-file-integrity-monitoring.md).
 9. Record evidence and findings using [validation and investigation](docs/09-validation-and-investigation.md).
+10. Continue with [Sysmon tuning, custom Wazuh rules, and APT Simulator](docs/12-sysmon-tuning-custom-rules-apt-simulator.md).
 
 ## Important security notes
 
@@ -73,6 +74,10 @@ The tutorial describes one Wazuh virtual appliance and one Windows VM. It does n
 - The tutorial's static-IP commands use example addresses from different subnets (`192.168.0.125` and gateway `192.168.0.1`) while its gateway example earlier is `192.168.1.1`. Do not copy these blindly. Determine your own subnet, interface, and gateway first.
 - A FIM alert for downloading or extracting an archive is not the same as a Sysmon process-creation alert. The two detection paths are validated separately in this documentation.
 - Do not publish API keys, passwords, private IP details that you consider sensitive, endpoint identifiers, or real malware samples in this repository.
+
+## Part 3: Sysmon tuning and adversary emulation
+
+The [Part 3 guide](docs/12-sysmon-tuning-custom-rules-apt-simulator.md) covers Sysmon Modular, PSGumshoe, responsible noise reduction, safe review of third-party Wazuh rules, and controlled APT Simulator investigations. Keep endpoint protections enabled and use a disposable VM snapshot.
 
 ## Part 2 configuration examples
 
@@ -91,12 +96,15 @@ The tutorial describes one Wazuh virtual appliance and one Windows VM. It does n
 - [ ] FIM detects a file creation, modification, and deletion in the monitored directory
 - [ ] VirusTotal enrichment tested without exposing sensitive files or API keys
 - [ ] Archive logging and PowerShell event collection validated
+- [ ] Sysmon tuning changes documented and event-volume comparison captured
+- [ ] Third-party Wazuh rules reviewed and manager loading validated
+- [ ] APT Simulator run in a disposable snapshot and telemetry investigated
 - [ ] Investigation notes completed
 - [ ] Screenshots sanitized and added
 
 ## Source
 
-Primary sources: supplied lessons **“Introduction to Wazuh Part 1: Setup and Detecting Malware”** and **“Intro to Wazuh Part 2: VirusTotal Integration and PowerShell Logging.”** The repository reorganizes and clarifies the supplied material; it does not claim to reproduce screenshots that were not included in the text supplied.
+Primary sources: supplied lessons **“Introduction to Wazuh Part 1: Setup and Detecting Malware”** and **“Intro to Wazuh Part 2: VirusTotal Integration and PowerShell Logging”**, and **“Wazuh Part 3: Sysmon Tuning, Wazuh Custom Rules, and APT Simulator.”** The repository reorganizes and clarifies the supplied material; it does not claim to reproduce screenshots that were not included in the text supplied.
 
 ## Disclaimer
 
