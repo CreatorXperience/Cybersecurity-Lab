@@ -2,6 +2,8 @@
 
 This walkthrough provisions a dedicated virtual machine for T-Pot using Linode, now part of Akamai Cloud. Provider menus, instance plans, regions, prices, and promotional offers change; use the current provider console and pricing pages.
 
+**Cloud compatibility note:** The upstream T-Pot project documents Telekom Open Telekom Cloud as a tested cloud deployment and describes AWS as limited; other providers are community-reported and may need adjustments. Linode/Akamai Cloud is used here as the learning example, not as an officially validated T-Pot platform. Treat this deployment as an experiment, validate every service and port, and be prepared to troubleshoot cloud networking differences.
+
 - [Linode / Akamai Cloud](https://www.linode.com/)
 - [Akamai Cloud documentation](https://techdocs.akamai.com/cloud-computing/docs)
 
