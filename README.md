@@ -109,3 +109,16 @@ Primary sources: supplied lessons **“Introduction to Wazuh Part 1: Setup and D
 ## Disclaimer
 
 This is an educational home-lab project. Detection alerts are signals for investigation, not proof by themselves that a host is compromised.
+
+
+## Cloud-based T-Pot honeypot
+
+A separate walkthrough covers deploying a multi-honeypot platform on a cloud VM, using Linode/Akamai Cloud as the example provider.
+
+- [Cloud T-Pot project overview](docs/13-cloud-tpot-honeypot/README.md)
+- [Architecture and safety](docs/13-cloud-tpot-honeypot/01-architecture-and-safety.md)
+- [Linode provisioning](docs/13-cloud-tpot-honeypot/02-linode-provisioning.md)
+- [T-Pot installation and validation](docs/13-cloud-tpot-honeypot/03-install-and-validate.md)
+- [Dashboard and telemetry analysis](docs/13-cloud-tpot-honeypot/04-dashboard-and-analysis.md)
+
+This is a separate cloud honeypot deployment guide; it does not imply that T-Pot is already deployed or integrated with the Wazuh lab.
