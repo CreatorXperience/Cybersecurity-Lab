@@ -19,6 +19,7 @@ This guide uses **Linode (Akamai Cloud)** as the example provider and **T-Pot** 
 2. [Provision a Linode cloud server](02-linode-provisioning.md)
 3. [Install and validate T-Pot](03-install-and-validate.md)
 4. [Access the dashboard and analyze telemetry](04-dashboard-and-analysis.md)
+5. [Analyze honeypot data, sessions, and malware artifacts](05-analyzing-honeypot-data.md)
 
 ## Deployment at a glance
 
