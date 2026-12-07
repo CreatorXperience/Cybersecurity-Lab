@@ -120,5 +120,6 @@ A separate walkthrough covers deploying a multi-honeypot platform on a cloud VM,
 - [Linode provisioning](docs/13-cloud-tpot-honeypot/02-linode-provisioning.md)
 - [T-Pot installation and validation](docs/13-cloud-tpot-honeypot/03-install-and-validate.md)
 - [Dashboard and telemetry analysis](docs/13-cloud-tpot-honeypot/04-dashboard-and-analysis.md)
+- [Honeypot data analysis and malware triage](docs/13-cloud-tpot-honeypot/05-analyzing-honeypot-data.md)
 
 This is a separate cloud honeypot deployment guide; it does not imply that T-Pot is already deployed or integrated with the Wazuh lab.
